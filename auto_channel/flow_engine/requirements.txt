@@ -1,0 +1,24 @@
+# Dependencias da automacao Google Flow (labs.google)
+# ---------------------------------------------------------------
+# Instalacao:
+#     pip install -r requirements.txt
+#     python -m playwright install chromium
+#
+# Verificacao:
+#     python verificar_setup.py
+# ---------------------------------------------------------------
+
+playwright==1.58.0          # controla o Chromium (core da automacao)
+customtkinter==5.2.2        # interface grafica (gui.py)
+                            # puxa automaticamente: darkdetect, packaging
+
+# Opcional - so necessario se a GUI passar a exibir imagens (CTkImage).
+# Hoje o codigo nao usa diretamente, mas deixamos disponivel.
+pillow>=10.0
+
+# ---------------------------------------------------------------
+# Fora do pip (instalar a parte):
+#   - Chromium do Playwright:  python -m playwright install chromium
+#   - ffmpeg + ffprobe (opcional, para o zoom 110% que remove a marca
+#     d'agua do video):  https://ffmpeg.org/download.html  (adicionar ao PATH)
+# ---------------------------------------------------------------

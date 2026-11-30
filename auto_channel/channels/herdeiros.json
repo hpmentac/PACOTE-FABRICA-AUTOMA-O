@@ -1,0 +1,99 @@
+{
+  "channel": "Herdeiros",
+  "slug": "herdeiros",
+  "category": "Documentario de pessoas reais",
+  "niche": "Documentario de pessoas reais",
+  "sub_niche": "fortunas-e-herdeiros",
+  "language": "pt-BR",
+  "format": "16:9",
+  "target_duration_seconds": 420,
+  "wpm_target": 160,
+  "voice": {
+    "provider": "darkplanner",
+    "_voice_note": "Fallback. O payload do Syntax manda o voice_id do canal e ele tem prioridade (0.27.1); isto so vale se o canal for disparado sem voz.",
+    "voice_id": "29bb5ba4-d122-4d65-9c7e-201d389ff5a1",
+    "speed": 1,
+    "volume": 1
+  },
+  "broll": {
+    "primary_source": "pexels",
+    "fallback_source": "pixabay",
+    "orientation": "landscape",
+    "clips_per_beat": 1,
+    "base_query_lang": "en",
+    "base_queries": []
+  },
+  "editor": {
+    "cut_seconds": 6,
+    "min_shot_seconds": 2.5,
+    "motion": true
+  },
+  "subtitle": {
+    "burn_in": true,
+    "words_per_line": 6,
+    "case": "normal",
+    "natural_break": true
+  },
+  "visual_director": {
+    "enabled": true,
+    "style_card": "photorealistic documentary, cinematic archival look, natural light, sharp intricate detail, period-accurate, no on-screen text",
+    "media_mix": {
+      "stock": 0,
+      "real": 0.95,
+      "still": 0,
+      "flow": 0.05
+    },
+    "_real_em_todos_note": "EXPERIMENTO 2026-08-13: o modelo para de escolher quais cenas merecem foto real. Todo bloco vira kind=real e quem decide e a busca, que ja degrada pro Flow sozinha. Junto sai o reuso de imagem (clip_ref), que existe pra economizar GERACAO e nao faz sentido quando a midia principal e download.",
+    "real_em_todos": true,
+    "_real_kinds_note": "Historia geopolitica REAL: os nomes que a narracao cita sao pessoas, lugares e eventos que existiram, entao 'pessoa' esta AUTORIZADO aqui de proposito (fica fora do default por causa dos canais de narrativa dramatizada, onde o nome do personagem e inventado e buscar por ele publicaria a foto de um terceiro).",
+    "real_kinds": [
+      "pessoa"
+    ],
+    "character_descriptors": [],
+    "reference_notes": "",
+    "audio_policy": "ambient_only",
+    "allow_scene_text": false,
+    "_real_note": "Medido em 2026-08-13 contra as fontes ao vivo, com consultas de um documentario sobre os Onassis: PESSOA resolveu 7 de 7; LUGAR/EVENTO/OBJETO resolveram 0 de 8 (ilha, iate, casamento, funeral, companhia aerea). O acervo entrega gente, nao cenario -- por isso real_kinds so tem 'pessoa' e o resto vai pro Flow, que faz cenario melhor porque faz sob medida pra frase."
+  },
+  "overlays": {
+    "style": "none"
+  },
+  "flow": {
+    "provider": "dp_desktop",
+    "image_model_dp": "nano_banana_2",
+    "image_model_chain": [
+      "nano_banana_2_lite",
+      "nano_banana_2",
+      "nano_banana_pro"
+    ],
+    "video_model_dp": "veo_3_1_lite_relaxed",
+    "duration": 8,
+    "dp_base_url": "http://127.0.0.1:7812",
+    "dp_api_key_env": "DARKPLANNER_DESKTOP_API_KEY",
+    "image_timeout_s": 600,
+    "video_timeout_s": 1800,
+    "stall_abort_s": 600,
+    "quality": "720p",
+    "rewrite_enabled": false,
+    "image_model": "Nano Banana 2",
+    "video_model": "Veo 3.1 - Lite [Lower Priority]",
+    "persistent": true,
+    "offscreen": true,
+    "attempts": 3,
+    "zoom_crop_110": true,
+    "video_account_id": "thigasconta01@gmail.com"
+  },
+  "real_images": {
+    "vision_enabled": true,
+    "_vision_note": "Sem isto o degrau de visao nao roda e a LEGENDA vira VETO: medido em 14/08 no Athina, 1093 de 1093 descartes foram por legenda, zero por epoca/download/visao. A legenda diz se a foto esta ASSOCIADA ao assunto, nao se ela MOSTRA o assunto.",
+    "watermark_cleanup": {
+      "enabled": true,
+      "strict": true,
+      "model_chain": [
+        "nano_banana_2",
+        "nano_banana_2_lite",
+        "nano_banana_pro"
+      ]
+    }
+  }
+}

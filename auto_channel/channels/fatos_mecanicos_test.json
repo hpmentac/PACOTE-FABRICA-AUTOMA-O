@@ -1,0 +1,168 @@
+{
+  "channel": "Fatos Mecânicos",
+  "slug": "fatos_mecanicos_test",
+  "source_dna": "C:/Users/thyag/Downloads/Dna Analiser/diagnoses/fatosmecanicos/diagnosis.json",
+  "niche": "automotivo",
+  "sub_niche": "caminhoes-logistica-curiosidades",
+  "language": "pt-BR",
+  "format": "16:9",
+  "target_duration_seconds": 120,
+  "wpm_target": 170,
+  "claude_model": "claude-sonnet-4-6",
+  "voice": {
+    "provider": "darkplanner",
+    "voice_id": "76c03d05-866b-464d-882d-fa9e0570bab5",
+    "voice_name": "Arnold - Br (pt-BR nativo, brazilian, middle_aged, narrative_story)",
+    "voice_name_hint": "masculina PT-BR, tom autoritativo/dramático",
+    "speed": 1.25,
+    "volume": 1.0,
+    "_note": "speed = velocidade da narração no /generate (0.5–1.5), feita na própria plataforma Dark Planner."
+  },
+  "script_template": {
+    "framework": "educational-explainer",
+    "tone": [
+      "authoritative",
+      "dramatic"
+    ],
+    "beats_outline": [
+      {
+        "beat_type": "cold_open",
+        "purpose": "cena cinematográfica em 2ª pessoa, presente, dramática. Comece com 'Você está ... às 2 da manhã'."
+      },
+      {
+        "beat_type": "hook",
+        "purpose": "apresente a suposição óbvia do espectador e diga que ela está errada ('aqui está o que ninguém te conta')."
+      },
+      {
+        "beat_type": "soft_cta",
+        "purpose": "'deixa o like e se inscreve... toda semana a gente destrói uma suposição óbvia que você carregava sem perceber'."
+      },
+      {
+        "beat_type": "premise",
+        "purpose": "pergunta-promessa que estrutura o vídeo ('Como isso é possível? A resposta é um sistema... vai te surpreender')."
+      },
+      {
+        "beat_type": "development",
+        "purpose": "explique o mecanismo em partes concretas (leis, equipamentos, engenharia, números reais, países). Use VÁRIOS beats de development."
+      },
+      {
+        "beat_type": "climax",
+        "purpose": "'é um sistema, cada parte depende da outra'."
+      },
+      {
+        "beat_type": "outro",
+        "purpose": "callback ao cold-open + assinatura 'há muito mais engenharia por trás do que qualquer um imagina ao ver um caminhão passar' + 'Obrigado por assistir até aqui'."
+      }
+    ],
+    "anchor_phrases": {
+      "cold_open": [
+        "Você está",
+        "às 2 da manhã"
+      ],
+      "hook": [
+        "aqui está o que ninguém te conta"
+      ],
+      "soft_cta": [
+        "deixa o like",
+        "toda semana a gente destrói uma suposição óbvia que você carregava sem perceber"
+      ],
+      "premise": [
+        "Como isso é possível?",
+        "A resposta é um sistema",
+        "vai te surpreender"
+      ],
+      "outro": [
+        "há muito mais engenharia por trás do que qualquer um imagina",
+        "Obrigado por assistir até aqui"
+      ]
+    },
+    "flow_target_min": 8,
+    "flow_target_max": 14,
+    "still_target_min": 2,
+    "still_target_max": 5,
+    "stock_target_max": 4,
+    "forced_flow_topics": [
+      "vista interna de mecanismo (cutaway / cross-section)",
+      "fluxo de torque, ar, combustivel, ou energia em movimento",
+      "freio-motor, freio-retarder, ou freio de servico em acao",
+      "diagrama 3D animado de sistema tecnico",
+      "engrenagens girando dentro de caixa de cambio",
+      "componente especifico que NAO existe em footage de banco"
+    ]
+  },
+  "titles": {
+    "formula": "pergunta-curiosidade",
+    "rules": "Comece com 'Por que' ou 'Como'. Sujeito: motoristas de caminhão / caminhoneiros / caminhões. Gap de curiosidade contraintuitivo. Caixa de frase (NÃO capslock), sem emoji, ~60-75 caracteres.",
+    "examples": [
+      "Por que os motoristas de caminhão preferem dormir na cabine (e não em um hotel)"
+    ]
+  },
+  "broll": {
+    "primary_source": "pexels",
+    "clips_per_beat": 3,
+    "fallback_source": "pixabay",
+    "orientation": "landscape",
+    "min_clip_seconds": 3,
+    "base_query_lang": "en",
+    "base_queries": [
+      "semi truck driving highway",
+      "truck driver cabin interior",
+      "truck dashboard close up",
+      "highway aerial night",
+      "diesel engine close up"
+    ]
+  },
+  "editor": {
+    "cut_seconds": 4.5,
+    "min_shot_seconds": 2.5
+  },
+  "subtitle": {
+    "burn_in": true,
+    "words_per_line": 4,
+    "case": "upper",
+    "natural_break": true,
+    "font_name": "Anton",
+    "font_size": 54,
+    "text_color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline_width": 4,
+    "alignment": 2,
+    "caption_font": "Arial Black",
+    "caption_size": 72,
+    "caption_margin_v": 120,
+    "caption_shadow": 2
+  },
+  "visual_director": {
+    "enabled": true,
+    "style_card": "gritty photorealistic mechanical detail, dramatic warm workshop lighting with deep shadows, subtle teal-and-orange cinematic color grade, shallow depth of field, premium cinematic 4k render, realistic Brazilian highway and truck culture, no videogame look",
+    "reference_notes": "",
+    "media_mix": {
+      "stock": 0.5,
+      "still": 0.35,
+      "flow": 0.15
+    },
+    "allow_scene_text": false,
+    "audio_policy": "ambient_only",
+    "character_descriptors": []
+  },
+  "flow": {
+    "provider": "dp_desktop",
+    "image_model_dp": "nano_banana_2",
+    "video_model_dp": "veo_3_1_lite_relaxed",
+    "duration": 8,
+    "dp_base_url": "http://127.0.0.1:7812",
+    "dp_api_key_env": "DARKPLANNER_DESKTOP_API_KEY",
+    "dp_token_file": "C:/Users/thyag/Downloads/audios teste/darkplanner_desktop/runtime_dump/dp_token.txt",
+    "image_timeout_s": 600,
+    "video_timeout_s": 1800,
+    "image_model": "Nano Banana 2",
+    "video_model": "Veo 3.1 - Lite [Lower Priority]",
+    "quality": "720p",
+    "persistent": true,
+    "offscreen": true,
+    "attempts": 3,
+    "zoom_crop_110": true,
+    "visual_style": "gritty photorealistic mechanical detail, dramatic warm workshop lighting with deep shadows, subtle teal-and-orange cinematic color grade, shallow depth of field, premium cinematic 4k render",
+    "video_account_id": "thigasconta01@gmail.com"
+  }
+}

@@ -1,0 +1,55 @@
+========================================================
+   FABRICA DE VIDEOS - COMO INSTALAR
+========================================================
+
+Sao 3 passos. Nao precisa digitar nada, nao precisa
+configurar nada. As chaves ja vem prontas aqui dentro.
+
+
+PASSO 1  -  Deixe esta pasta onde ela esta
+             (ou mova pra onde quiser ANTES de instalar,
+              tipo D:\Fabrica\auto_channel)
+
+
+PASSO 2  -  FECHE o Syntax Desktop, se ele estiver aberto.
+
+
+PASSO 3  -  Clique 2 vezes no arquivo:
+
+                 INSTALAR.bat
+
+             Se o Windows perguntar algo, clique em
+             "Mais informacoes" -> "Executar assim mesmo".
+
+             Espere. Pode levar de 5 a 15 minutos.
+             Ele instala tudo sozinho e avisa quando terminar.
+
+
+========================================================
+   DEPOIS QUE INSTALAR
+========================================================
+
+Sempre que for produzir video:
+
+   1. abra o DP DESKTOP e DEIXE ELE ABERTO
+      (e ele que desenha as imagens - se fechar, falha)
+
+   2. abra o SYNTAX DESKTOP
+
+   3. use normal: gere o roteiro e clique em
+      "Enviar ao editor"
+
+Um video longo leva de 40 minutos a 1 hora pra ficar
+pronto. E normal. Quando terminar, o card anda sozinho
+de "Audio" pra "Edicao".
+
+
+========================================================
+   SE DER ALGUM PROBLEMA
+========================================================
+
+Rode o INSTALAR.bat de novo: ele mostra na tela,
+em portugues, o que esta faltando.
+
+IMPORTANTE: nao mande este pacote pra ninguem de fora.
+Tem as chaves de acesso do sistema aqui dentro.

@@ -1,0 +1,14 @@
+{
+  "host": "127.0.0.1",
+  "port": 5582,
+  "python": "python",
+  "manageWorker": false,
+  "workerId": "w1",
+  "defaultChannel": "ecosdasenzala",
+  "channelMap": {
+    "Ecos da Senzala": "ecosdasenzala",
+    "Fatos Mecanicos": "fatos_mecanicos"
+  },
+  "_extraArgs_note": "NUNCA coloque --title aqui: no fluxo Syntax a bridge manda --script-file (roteiro pronto do Syntax). Um --title em extraArgs faria o run.py RE-GERAR o roteiro e IGNORAR o texto do Syntax. Deixe VAZIO salvo se souber exatamente o que faz.",
+  "extraArgs": []
+}

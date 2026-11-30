@@ -1,0 +1,23 @@
+# Dependências do auto_channel (a "Fábrica" de vídeos long-form).
+# Instale com:  pip install -r auto_channel/requirements.txt
+#
+# Python 3.10+ (testado no 3.10 e 3.11). Use o MESMO Python que a bridge chama
+# (bridge/bridge-config.json -> campo "python"), senão o worker sobe sem as libs
+# e todo job falha com ModuleNotFoundError.
+
+# --- OBRIGATÓRIAS ---
+requests>=2.31      # HTTP: Dark Planner (TTS), Supabase, Pexels, DP Desktop
+json_repair>=0.25   # conserta JSON malformado do Claude/Vexira (Visual Director)
+
+# --- OPCIONAL ---
+# Só se o canal usar o provider de imagem "flow" (Google Flow via Playwright).
+# O padrão dos canais é "dp_desktop" (DP Desktop local) e NÃO precisa disto.
+# Se for usar:  pip install playwright && python -m playwright install chromium
+# playwright>=1.40
+
+# Só se o canal usar fotos REAIS (kind="real", real_images/framing.py).
+# SEM Pillow, framing.preparar() é um no-op SILENCIOSO (devolve a imagem
+# intocada, nunca levanta) — um preview do Getty de 612px entra direto na
+# timeline 1920x1080 sob o Ken Burns do editor, esticado e borrado, em vez de
+# ser ampliado/enquadrado antes.
+Pillow>=10.0

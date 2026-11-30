@@ -1,0 +1,128 @@
+{
+  "channel": "__MODELO__",
+  "slug": "__modelo__",
+  "niche": "historia",
+  "sub_niche": "drama-de-epoca-abandono-it",
+  "language": "mul",
+  "format": "16:9",
+  "_duration_note": "Roteiros do Syntax vem com ~3.5k-3.9k palavras. A 155 wpm efetivos isso da ~23-25 min. 1500s e o alvo coerente (afeta lean_mode + flow_budget).",
+  "target_duration_seconds": 1500,
+  "wpm_target": 155,
+  "_flow_budget_note": "HOOK ANIMADO: ~7 clipes Veo (8s cada) concentrados nos primeiros 60s (flow_front_load_seconds). Resto = imagens still + Ken Burns. Veo e lento; 7 e o teto conservador.",
+  "flow_budget": 7,
+  "claude_model": "claude-sonnet-4-6",
+  "_script_note": "Este canal recebe ROTEIRO PRONTO do Syntax (--script-file). O roteirista IA (--title) NAO e usado aqui. script_template fica so como referencia de tom.",
+  "voice": {
+    "provider": "darkplanner",
+    "voice_id": "3f2d47d2-1396-4917-b624-d6a153439cbd",
+    "voice_name": "Guillermo Brazalez - Multilingual",
+    "_voice_note": "Mesma voz MULTILINGUE do canal ABANDONO - PL/DE (Guillermo Brazalez). A API de TTS nao aceita parametro de idioma: o modelo detecta o idioma pelo TEXTO do roteiro. Sotaque em it-IT nao foi validado por escuta — se soar estranho, gerar uma amostra curta antes de produzir em lote.",
+    "speed": 1.1,
+    "volume": 1.0
+  },
+  "script_template": {
+    "framework": "drama-de-epoca-abandono",
+    "tone": [
+      "melancolico",
+      "sombrio",
+      "contemplativo",
+      "fatalista",
+      "digno"
+    ]
+  },
+  "broll": {
+    "_note": "Desligado na pratica: media_mix.stock = 0.0 (nada de banco). Queries ficam so como fallback de emergencia.",
+    "primary_source": "pexels",
+    "fallback_source": "pixabay",
+    "orientation": "landscape",
+    "min_clip_seconds": 3,
+    "base_query_lang": "en",
+    "base_queries": [
+      "cold grey daylight through tall window",
+      "fireplace embers dark manor room",
+      "old parchment documents on wooden table",
+      "winter fog bare trees estate"
+    ]
+  },
+  "editor": {
+    "cut_seconds": 6.0,
+    "min_shot_seconds": 3.5,
+    "_note": "Ritmo contemplativo (mesmo do drama historico): corte a cada ~6s, plano minimo 3.5s."
+  },
+  "subtitle": {
+    "_note": "Legenda no padrao da referencia: sans-serif pesada branca, contorno preto, palavra ativa em AMARELO (karaoke). Arial Black e nativa do Windows e cobre os acentos italianos (a/e/i/o/u com crase e agudo). case: normal — italiano usa maiuscula/minuscula normal.",
+    "burn_in": true,
+    "words_per_line": 3,
+    "case": "normal",
+    "natural_break": true,
+    "font_name": "Arial Black",
+    "font_size": 48,
+    "text_color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline_width": 4,
+    "alignment": 2,
+    "caption_font": "Arial Black",
+    "caption_size": 64,
+    "caption_margin_v": 120,
+    "caption_shadow": 2,
+    "caption_karaoke": true
+  },
+  "graphic": {
+    "theme": {
+      "_note": "accent = cor da palavra ativa no karaoke (captions.py). Amarelo, igual a referencia.",
+      "accent": "#FFE500"
+    }
+  },
+  "visual_director": {
+    "enabled": true,
+    "_style_note": "Style Card derivado da imagem de referencia enviada pelo usuario: salao de mansao europeia com lambris de madeira, retratos a oleo em molduras douradas, janelas altas com luz cinzenta de inverno, lareira, trajes de epoca em la escura e pele, reuniao familiar/legal grave. Paleta dessaturada: carvao, azul-ardosia, nogueira, pergaminho.",
+    "style_card": "cinematic 18th-19th century European period drama, natural window light with cold overcast blue-grey key and warm firelight fill, wood-panelled manor interiors with gilded oil portraits and tall mullioned windows, muted desaturated palette of charcoal, slate blue, walnut brown and aged parchment, heavy dark wool and fur-trimmed period costumes, restrained naturalistic faces, 35mm film look with shallow depth of field and fine grain, solemn oppressive stillness, no modern objects, no saturated colours, no studio gloss, no AI-render sharpness",
+    "media_mix": {
+      "stock": 0.0,
+      "still": 0.72,
+      "flow": 0.28
+    },
+    "character_descriptors": [],
+    "reference_notes": "Referencia: interior de mansao europeia de epoca, mesa de madeira polida com maco de documentos, quatro figuras em trajes escuros (homem idoso de pe inclinado sobre a mesa, mulher madura de casaco de pele, homem barbado sentado, jovem mulher de xale de la), lareira acesa a direita, retratos a oleo nas paredes, janelas altas com luz fria de inverno. Clima: tensao contida, julgamento familiar, abandono. Personagens VARIAM por video (nao ha protagonista fixo).",
+    "audio_policy": "ambient_only",
+    "allow_scene_text": false,
+    "_budget_note": "60 imagens unicas para ~25 min (o resto reusa via clip_ref + Ken Burns). Subir isso encarece e demora muito mais.",
+    "unique_image_budget": 60,
+    "enforce_image_budget": true,
+    "flow_front_load_seconds": 60
+  },
+  "overlays": {
+    "_note": "Pack de EPOCA (PeriodCard). Drama de epoca nao leva overlay de estatistica/processo/comparacao (aquilo e do canal de explainer).",
+    "style": "period",
+    "max_count": 6
+  },
+  "bank": {
+    "enabled": false,
+    "max_uses": 4,
+    "max_fraction": 0.4
+  },
+  "flow": {
+    "provider": "dp_desktop",
+    "_keyonly_note": "MODO KEY-ONLY (X-API-Key do .env DARKPLANNER_DESKTOP_API_KEY). account_id PINADO evita a rota interna /api/accounts (que exige o token do patch). Trocar account_id se usar outra conta Google no DP.",
+    "account_id": "thigasconta01@gmail.com",
+    "rewrite_enabled": false,
+    "image_model_dp": "nano_banana_pro",
+    "video_model_dp": "veo_3_1_lite_relaxed",
+    "duration": 8,
+    "dp_base_url": "http://127.0.0.1:7812",
+    "dp_token_file": "D:/PACOTE-FABRICA-auto_channel/runtime_dump/dp_token.txt",
+    "dp_api_key_env": "DARKPLANNER_DESKTOP_API_KEY",
+    "image_timeout_s": 600,
+    "video_timeout_s": 1800,
+    "image_model": "Nano Banana Pro",
+    "video_model": "Veo 3.1 - Lite [Lower Priority]",
+    "quality": "720p",
+    "persistent": true,
+    "offscreen": true,
+    "attempts": 3,
+    "zoom_crop_110": true,
+    "visual_style": "cinematic 18th-19th century European period drama, cold overcast window light with warm firelight fill, wood-panelled manor interiors, muted charcoal / slate blue / walnut palette, 35mm film grain"
+  },
+  "category": "historia",
+  "_MODELO_note": "Este e o MODELO usado pela ponte pra criar canais novos automaticamente. Quando chega um roteiro de um canal que ainda NAO tem config, a ponte clona este arquivo, poe o nome do canal do Syntax e adivinha o idioma pelo nome (- PL/- DE/- IT...). Assim: criar canal no Syntax + botar titulo = funciona, sem precisar criar JSON na mao. Vale para canais do MESMO estilo (drama de epoca abandono). Para um nicho DIFERENTE, peca um config proprio. Arquivos comecando com _ sao ignorados na descoberta."
+}

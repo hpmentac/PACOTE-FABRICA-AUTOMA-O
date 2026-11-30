@@ -1,0 +1,26 @@
+{
+  "kind": "fabrica",
+  "version": 1,
+  "_comment": "quality e cut_seconds saíram na revisão final de 2026-08-04: zero consumidor no código (quality só é lido por flow_runner.py, alcançável apenas com flow.provider=playwright_local — os 9 canais reais usam dp_desktop; cut_seconds nunca foi lido por editor.py, que só consome editor.motion e editor.keep_temp). real_upscale_abaixo_de saiu na mudança de contrato de 2026-08-13 (real_images passou a enquadrar por CABER, nunca recorta — o piso de pixels da FONTE virou redundante com a escala que o próprio preparar() calcula pra decidir o upscale; substituído por real_upscale_acima_de, teto de ESCALA). Publicar um controle que sabidamente não faz nada (ou que discorda de outro que decide a mesma coisa) é o mesmo defeito que esta feature existe para consertar. Podem voltar ao painel no dia em que ganharem consumidor de verdade — nesse caso, reintroduza também a entrada correspondente em run.py::_RENDER_PATHS.",
+  "controls": [
+    { "key": "estilo_edicao", "label": "Origem das imagens", "type": "enum",
+      "options": [
+        { "value": "do_canal", "label": "Configuração antiga" },
+        { "value": "ia_total", "label": "IA total" },
+        { "value": "documentario", "label": "Foto real de acervo" }
+      ],
+      "default": "do_canal", "scope": "conteudo", "level": "canal",
+      "help": "IA total cria todas as cenas com IA. Foto real de acervo procura primeiro no Getty e em outros acervos; usa IA apenas quando não encontra uma foto adequada." },
+    { "key": "limpar_marca_dagua", "label": "Limpar marca d'água da foto real", "type": "toggle",
+      "default": false, "scope": "conteudo", "level": "canal",
+      "help": "Só tem efeito em 'Foto real de acervo': sem foto real não há marca para limpar. Custa jobs do Dark Planner por vídeo. Ignorado enquanto o estilo estiver em 'Como está no arquivo'." },
+    { "key": "subtitle_words_per_line", "label": "Palavras por linha da legenda", "type": "range", "min": 1, "max": 10, "step": 1, "default": 6, "scope": "conteudo", "level": "canal" },
+    { "key": "subtitle_burn_in", "label": "Queimar legenda no vídeo", "type": "toggle", "default": true, "scope": "conteudo", "level": "canal" },
+    { "key": "flow_budget", "label": "Clipes de IA por vídeo", "type": "range", "min": 0, "max": 30, "step": 1, "default": 15, "scope": "conteudo", "level": "canal", "help": "Veo é lento. Acima de ~15 o render estica muito." },
+    { "key": "vd_workers", "label": "Lotes de imagem em paralelo", "type": "range", "min": 1, "max": 12, "step": 1, "default": 8, "scope": "maquina", "level": "automacao", "help": "Quantos lotes o Visual Director dispara juntos." },
+    { "key": "real_min_lado_maior", "label": "Lado maior mínimo da foto real (px)", "type": "range", "min": 200, "max": 2000, "step": 50, "default": 500, "scope": "conteudo", "level": "canal", "help": "Foto menor que isso é descartada antes de qualquer conferência." },
+    { "key": "real_upscale_acima_de", "label": "Ampliar com IA quando a escala passar de", "type": "range", "min": 1, "max": 5, "step": 0.1, "default": 2.0, "scope": "maquina", "level": "automacao", "help": "Sem recorte, o enquadramento é por CABER — abaixo de ~2x o LANCZOS sozinho já é indistinguível do Real-ESRGAN (medido) e é instantâneo; o Real-ESRGAN só ganha o próprio custo (~4s, disputando GPU com o render) acima disso." },
+    { "key": "real_upscale_modelo", "label": "Modelo do Real-ESRGAN", "type": "text", "default": "realesrgan-x4plus", "scope": "maquina", "level": "automacao", "help": "Nome do modelo (.bin/.param) na pasta de modelos. NUNCA deixar vazio nem usar o default do binário (realesr-animevideov3, modelo de ANIME) — realesrgan-x4plus é o modelo geral de fotos; 4xNomos8kSC e 4x_NMKD-Siax_200k também estão disponíveis pra comparar." },
+    { "key": "real_realesrgan_dir", "label": "Pasta do Real-ESRGAN", "type": "text", "default": "", "scope": "maquina", "level": "automacao", "help": "Pasta com realesrgan-ncnn-vulkan.exe. VAZIO DESLIGA a ampliação por IA — sem ela, preview de 612px do Getty é só esticada pelo LANCZOS, sem detalhe reconstruído." }
+  ]
+}

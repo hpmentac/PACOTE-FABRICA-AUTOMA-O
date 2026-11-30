@@ -1,0 +1,77 @@
+{
+  "channel": "FoundButNotHome",
+  "slug": "foundbutnothome",
+  "category": "Desaparecimento",
+  "niche": "Desaparecimento",
+  "sub_niche": "",
+  "language": "en-US",
+  "format": "16:9",
+  "target_duration_seconds": 600,
+  "wpm_target": 160,
+  "voice": {
+    "provider": "darkplanner",
+    "voice_id": "",
+    "speed": 1,
+    "volume": 1
+  },
+  "broll": {
+    "primary_source": "pexels",
+    "fallback_source": "pixabay",
+    "orientation": "landscape",
+    "clips_per_beat": 1,
+    "base_query_lang": "en-US",
+    "base_queries": []
+  },
+  "editor": {
+    "cut_seconds": 6,
+    "min_shot_seconds": 2.5,
+    "motion": true
+  },
+  "subtitle": {
+    "burn_in": true,
+    "words_per_line": 6,
+    "case": "normal",
+    "natural_break": true
+  },
+  "visual_director": {
+    "enabled": true,
+    "style_card": "photorealistic, cinematic, shallow depth of field, sharp intricate detail",
+    "media_mix": {
+      "stock": 0,
+      "still": 0.7,
+      "flow": 0.3
+    },
+    "character_descriptors": [],
+    "reference_notes": "",
+    "audio_policy": "ambient_only",
+    "allow_scene_text": false
+  },
+  "overlays": {
+    "style": "none"
+  },
+  "flow": {
+    "provider": "dp_desktop",
+    "image_model_dp": "nano_banana_2",
+    "image_model_chain": [
+      "nano_banana_2_lite",
+      "nano_banana_2",
+      "nano_banana_pro"
+    ],
+    "video_model_dp": "veo_3_1_lite_relaxed",
+    "duration": 8,
+    "dp_base_url": "http://127.0.0.1:7812",
+    "dp_api_key_env": "DARKPLANNER_DESKTOP_API_KEY",
+    "image_timeout_s": 600,
+    "video_timeout_s": 1800,
+    "stall_abort_s": 600,
+    "quality": "720p",
+    "rewrite_enabled": false,
+    "image_model": "Nano Banana 2",
+    "video_model": "Veo 3.1 - Lite [Lower Priority]",
+    "persistent": true,
+    "offscreen": true,
+    "attempts": 3,
+    "zoom_crop_110": true,
+    "video_account_id": "thigasconta01@gmail.com"
+  }
+}

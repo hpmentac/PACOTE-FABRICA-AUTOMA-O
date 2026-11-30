@@ -1,0 +1,11 @@
+{
+  "host": "127.0.0.1",
+  "port": 5582,
+  "python": "C:/Users/user/AppData/Local/Programs/Python/Python311/python.exe",
+  "manageWorker": true,
+  "workerId": "w1",
+  "_channelMap_note": "VAZIO de proposito: a bridge auto-descobre os canais lendo channels/*.json (casa pelo NOME ou slug). Canal sem config = erro claro.",
+  "channelMap": {},
+  "_extraArgs_note": "NUNCA coloque --title aqui: no fluxo Syntax a bridge manda --script-file (roteiro pronto). Um --title faria o run.py RE-GERAR o roteiro e ignorar o texto do Syntax.",
+  "extraArgs": []
+}

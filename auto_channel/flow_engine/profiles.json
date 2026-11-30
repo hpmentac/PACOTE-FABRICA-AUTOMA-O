@@ -1,0 +1,24 @@
+{
+  "profiles": [
+    {
+      "name": "thiagonascimento8838",
+      "storage": "storage.json",
+      "projects": [
+        "https://labs.google/fx/pt-br/tools/flow/project/87f7aab5-98a4-4c6d-9094-628b96c13f9a",
+        "https://labs.google/fx/pt-br/tools/flow/project/18167b96-ab0c-4ba8-9521-2973ecd15829",
+        "https://labs.google/fx/pt-br/tools/flow/project/f928d673-5be9-44e9-8d61-459d0111b0ef",
+        "https://labs.google/fx/pt-br/tools/flow/project/2c38f2a8-e6e8-437b-a56a-7c2acd5e18b5"
+      ]
+    },
+    {
+      "name": "marinapimenta76",
+      "storage": "storage2.json",
+      "projects": [
+        "https://labs.google/fx/pt-br/tools/flow/project/87238e8e-e24a-463d-8865-0a09a47016c4",
+        "https://labs.google/fx/pt-br/tools/flow/project/a9b60486-f9d8-43ef-b748-7132dead8f56",
+        "https://labs.google/fx/pt-br/tools/flow/project/3e173209-c4a7-49d0-a704-942100f93d5f",
+        "https://labs.google/fx/pt-br/tools/flow/project/5a9747b9-6ab3-48a4-934c-76807f59b6a6"
+      ]
+    }
+  ]
+}

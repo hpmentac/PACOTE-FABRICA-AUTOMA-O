@@ -1,0 +1,19 @@
+# deps / caches
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+
+# secrets
+.env
+.claude/settings.local.json
+
+# runtime output
+auto_channel/jobs/
+runs/
+auto_channel/runs/
+auto_channel/flow_engine/_debug/
+auto_channel/.syntax-update-staging-*/
+auto_channel/remotion/out/
+*.log

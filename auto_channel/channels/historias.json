@@ -1,0 +1,237 @@
+{
+  "channel": "Historias",
+  "slug": "historias",
+  "niche": "historia",
+  "sub_niche": "escravidao-colonial-brasil",
+  "language": "pt-BR",
+  "format": "16:9",
+  "target_duration_seconds": 1800,
+  "_flow_budget_note": "HOOK ANIMADO: ~7 clipes Veo (8s cada ≈ 56s) concentrados nos primeiros 60s (visual_director.flow_front_load_seconds). Resto do vídeo = imagens (still + Ken Burns). Veo é lento e sensível ao auto-update do DP — 7 é o teto conservador que enche o hook sem estourar o tempo de render.",
+  "flow_budget": 7,
+  "wpm_target": 155,
+  "claude_model": "claude-sonnet-4-6",
+  "_script_skill_note": "Skill de roteiro estilo Anthropic (SKILL.md + references/). O skill_loader inlina os references no prompt (pipeline headless). Aponta pra pasta SEM instalar copia flat em skills/.",
+  "script_skill": "roteiro-historia-viral",
+  "_script_passes_note": "MULTI-PASS ato-a-ato: single-shot comprime roteiro longo (~22min). 3 atos (~1.600 palavras cada) atingem ~30min com MENOS emendas que 5 (menos contradicao). Total = 1 canon + 3 atos = 4 chamadas. script_revise=false (a revisao de continuidade era +1 chamada cara que so resolvia parte; 3 atos ja tem poucas emendas). Ver script_writer._write_script_multipass.",
+  "script_passes": 3,
+  "script_revise": false,
+  "voice": {
+    "provider": "darkplanner",
+    "voice_id": "76c03d05-866b-464d-882d-fa9e0570bab5",
+    "voice_name": "Arnold - Br (pt-BR nativo, brazilian, middle_aged, narrative_story)",
+    "voice_name_hint": "masculina PT-BR, tom autoritativo/dramatico",
+    "speed": 1.15,
+    "volume": 1.0,
+    "_note": "Mesma voz do canal Fatos Mecanicos. Speed reduzido de 1.25 -> 1.15 (drama historico contemplativo pede ritmo mais lento; FM era educacional rapido). Mudar speed = nova geracao = 1 credito."
+  },
+  "script_template": {
+    "framework": "storyland-faceless-vinganca-historica",
+    "tone": [
+      "sombrio",
+      "moralizador",
+      "sensorial",
+      "fatalista",
+      "indignado",
+      "teatral"
+    ],
+    "target_word_count_min": 6300,
+    "target_word_count_max": 7500,
+    "beats_outline": [
+      {
+        "beat_type": "cold_open",
+        "purpose": "Hook brutal em 30s com SEIS elementos obrigatorios: vilao + crueldade concreta; vitima + oficio; objeto/animal/ingrediente estranho; promessa de queda publica; prova escondida; frase moral ominosa. Use 'sem saber', 'mas', 'no fim', 'a prova' precocemente. (3-5%)"
+      },
+      {
+        "beat_type": "hook",
+        "purpose": "Contexto historico/sensorial — luz, calor, cheiro, som, ambiente. Imersao no mundo da fazenda/casa grande. (5-12%)"
+      },
+      {
+        "beat_type": "soft_cta",
+        "purpose": "Apresentacao da vitima por oficio + habilidade invisivel + ferida visivel + paciencia silenciosa. Insercao discreta de chamada (mid-roll integrada ao tom: 'se voce nao engole esse tipo de mentira bem vestida...'). (10-20%)"
+      },
+      {
+        "beat_type": "premise",
+        "purpose": "Apresentacao do vilao + mascara publica + crueldade concreta em cena. Insercao do segredo maior (crime mais profundo que a crueldade inicial). (15-30%)"
+      },
+      {
+        "beat_type": "development",
+        "purpose": "MAJOR DA NARRATIVA: descoberta da arma simbolica -> preparacao silenciosa ritualizada -> primeiro risco de descoberta -> evento publico montado -> sintomas iniciais do vilao (suor/tremor/palidez) -> prova fisica aparece -> autoridade observa. Use conectores fortes ('Mas...', 'So que...', 'Foi ai que...', 'Repara bem...'). Abra loops paralelos. (30-85%)"
+      },
+      {
+        "beat_type": "climax",
+        "purpose": "Autoridade valida a prova + tentativa de inversao (vilao culpa vitima) + queda completa publica. Castigo simetrico ao crime. (85-92%)"
+      },
+      {
+        "beat_type": "outro",
+        "purpose": "Epilogo em forma de lenda local. Ultima frase como proverbio ('No fim, ...'). CTA final com pergunta moral sobre o castigo. (92-100%)"
+      }
+    ],
+    "anchor_phrases": {
+      "hook_openers": [
+        "O coronel achou que",
+        "A sinha achou que",
+        "Sem saber",
+        "Mas o que ele nao sabia era que",
+        "No fim daquela noite"
+      ],
+      "transitions": [
+        "Mas...",
+        "So que...",
+        "O problema e que...",
+        "Foi ai que...",
+        "Foi entao que...",
+        "Nesse momento...",
+        "O que ninguem sabia...",
+        "O que ninguem esperava...",
+        "O risco agora era...",
+        "O cerco estava se fechando...",
+        "Repara bem...",
+        "Repara nisso...",
+        "Presta atencao nesse detalhe..."
+      ],
+      "morals": [
+        "quem planta dor colhe dor",
+        "a terra devolve o que nela e enterrado",
+        "a mascara dos poderosos sempre cai",
+        "a podridao escondida acaba aparecendo"
+      ],
+      "outro": [
+        "No fim",
+        "Anos depois, o povo ainda falava daquela noite"
+      ],
+      "cta_final": [
+        "Se essa historia de justica tocou voce",
+        "deixe seu like e se inscreve no canal",
+        "Comenta aqui embaixo de qual cidade ou estado voce esta assistindo"
+      ]
+    },
+    "flow_target_min": 6,
+    "flow_target_max": 15,
+    "still_target_min": 30,
+    "still_target_max": 60,
+    "stock_target_max": 80,
+    "forced_flow_topics": [
+      "close-up de rosto humano em emocao intensa (medo, dor, indignacao, resignacao)",
+      "chama de vela tremulando em quarto escuro",
+      "maos preparando alimento, panela fervendo, vapor subindo",
+      "objeto simbolico em primeiro plano (anel, documento, frasco, bau)",
+      "olhar do vilao quando o sintoma comeca (gota de suor, tremor)",
+      "mancha aparecendo em tecido limpo (lencol, anagua, libre)",
+      "evento publico em camera lenta (mesa de banquete, baile, carruagem na estrada)",
+      "passos correndo em chao de terra ou madeira velha",
+      "olhar direto pra camera em chiaroscuro de vela"
+    ]
+  },
+  "titles": {
+    "formula": "storyland-vinganca-contraste",
+    "rules": "A/O [ESCRAVA/ESCRAVO + oficio] que [acao secreta com elemento estranho] no/na [ambiente de poder]: [consequencia grotesca ou revelacao]. CAPSLOCK no oficio/elemento estranho/objeto. Contraste obrigatorio (luxo vs nojo, doce vs corrosivo, limpo vs praga). Sem emoji. ~80-110 caracteres.",
+    "examples": [
+      "O ESCRAVO Que Serviu Carne de URUBU Temperada Como Faisao no Banquete: A Peste Negra da Casa Grande",
+      "A ESCRAVA que trocou o acucar por 'Polvora Branca' no bolo da Sinha: O Estomago Corroido",
+      "O ESCRAVO MATEIRO que soltou uma SURUCUCU na Carruagem do Coronel: A Passageira que Ninguem Viu",
+      "A ESCRAVA que ferveu os Lencois da Casa Grande com 'Agua de Bicho-de-Pe': A Peste que Furou a Pele"
+    ]
+  },
+  "broll": {
+    "primary_source": "pexels",
+    "clips_per_beat": 3,
+    "fallback_source": "pixabay",
+    "orientation": "landscape",
+    "min_clip_seconds": 3,
+    "base_query_lang": "en",
+    "base_queries": [
+      "candle flame slow flicker dark room",
+      "old wooden floorboards close up",
+      "rustic linen cloth folds",
+      "sugar cane field at dusk",
+      "vintage oil lamp lit interior",
+      "rain on old wooden window",
+      "horse drawn carriage dirt road",
+      "hands working rope or hemp",
+      "colonial brazilian plantation",
+      "shadowed historical interior",
+      "rough cotton fabric texture",
+      "old hand written letter parchment",
+      "iron chains rust close up",
+      "barefoot walking on earth ground"
+    ]
+  },
+  "editor": {
+    "cut_seconds": 6.0,
+    "min_shot_seconds": 3.5,
+    "_note": "Ritmo mais lento que Fatos Mecanicos (4.5s) - drama historico contemplativo respira mais. Cortes a cada ~6s, plano minimo 3.5s. Mantem o anti-loop do editor."
+  },
+  "subtitle": {
+    "burn_in": true,
+    "words_per_line": 3,
+    "case": "lower",
+    "natural_break": true,
+    "font_name": "Cormorant Garamond",
+    "font_size": 48,
+    "text_color": "#F5E6D3",
+    "outline_color": "#1a0e08",
+    "outline_width": 3,
+    "alignment": 2,
+    "caption_font": "Cormorant Garamond",
+    "caption_size": 64,
+    "caption_margin_v": 140,
+    "caption_shadow": 2,
+    "_note": "Legenda discreta combina com drama historico: caixa-baixa, fonte serifada (Cormorant Garamond - instalavel gratis pelo Google Fonts), creme suave sobre contorno preto profundo. Se a fonte nao estiver instalada, FFmpeg cai pra default - instale via Google Fonts (drag & drop no Windows)."
+  },
+  "visual_director": {
+    "enabled": true,
+    "style_card": "cinematic 19th-century Brazilian historical drama, 35mm anamorphic with subtle film grain, candlelight chiaroscuro and amber-on-walnut palette with dried-blood crimson accents, period cotton/linen costumes worn and stained, claustrophobic dark interior framing, organic skin texture with sweat and dirt, no clean studio look, no modern colors, no AI-render sharpness",
+    "media_mix": {
+      "stock": 0.0,
+      "still": 0.72,
+      "flow": 0.28
+    },
+    "character_descriptors": [],
+    "reference_notes": "Imagem de referencia: cena de parto/sofrimento em quarto colonial iluminado por velas. Mulher branca em vestido de epoca manchado de sangue, figura negra (escravizada) atras. Iluminacao chiaroscuro tipo Caravaggio. Paleta ambar/walnut/sangue seco. Tensao opressiva, claustrofobica. Sem modernidade, sem glamour. Personagens VARIAM por video (nao ha protagonista fixo).",
+    "audio_policy": "ambient_only",
+    "allow_scene_text": false,
+    "unique_image_budget": 60,
+    "enforce_image_budget": true,
+    "flow_front_load_seconds": 60
+  },
+  "overlays": {
+    "_note": "Pack de ÉPOCA (PeriodCard: abertura + ato + moral) — NUNCA o pack neon de explainer do Fatos Mecânicos. Drama histórico cinematográfico não leva stat/processo/comparação.",
+    "style": "period",
+    "max_count": 6
+  },
+  "bank": {
+    "_note": "DESLIGADO por decisão baseada em dados (2026-07-09): medição em 2.534 prompts de 17 vídeos mostrou ~0% de similaridade cross-vídeo (o Visual Director escreve descrições únicas por história). Banco por prompt = ~0% de reuso aqui. Substrato testado fica (asset_bank.py); reativar só se virar pool de TEXTURA abstrata por categoria (subconjunto seguro anti-repetição). max_uses/max_fraction = política anti-strike quando ligado.",
+    "enabled": false,
+    "max_uses": 4,
+    "max_fraction": 0.4
+  },
+  "flow": {
+    "provider": "dp_desktop",
+    "_keyonly_note": "MODO KEY-ONLY (API oficial do DP, X-API-Key no .env DARKPLANNER_DESKTOP_API_KEY). account_id PINADO evita a rota interna /api/accounts (que exige token do patch, obsoleto); rewrite_enabled=false evita o set-rewrite interno. Fim do dp_patch e dos 401 do auto-update. Trocar account_id pela conta Google desejada no DP.",
+    "rewrite_enabled": false,
+    "image_model_dp": "nano_banana_2",
+    "_image_model_chain_note": "FALLBACK DE MODELO: comeca no 1o (rapido/barato) e cai pro proximo quando o atual bate o limite (cota/credito) OU fica preso em pending por stall_abort_s — sem travar o video. O job preso e cancelado antes da troca. Sticky por conta+run: depois do fallback, as imagens seguintes ja pulam o modelo indisponivel. Prioridade natural pro topo. O 1o da lista sobrescreve o image_model_dp como preferido. Confirme os slugs validos com LISTAR-MODELOS.bat (DP aberto).",
+    "image_model_chain": [
+      "nano_banana_2_lite",
+      "nano_banana_2",
+      "nano_banana_pro"
+    ],
+    "video_model_dp": "veo_3_1_lite_relaxed",
+    "duration": 8,
+    "dp_base_url": "http://127.0.0.1:7812",
+    "dp_api_key_env": "DARKPLANNER_DESKTOP_API_KEY",
+    "image_timeout_s": 600,
+    "video_timeout_s": 1800,
+    "image_model": "Nano Banana 2",
+    "video_model": "Veo 3.1 - Lite [Lower Priority]",
+    "quality": "720p",
+    "persistent": true,
+    "offscreen": true,
+    "attempts": 3,
+    "zoom_crop_110": true,
+    "visual_style": "cinematic 19th-century Brazilian historical drama, 35mm anamorphic with subtle film grain, candlelight chiaroscuro, amber-on-walnut palette with dried-blood crimson accents",
+    "_note": "Mesmo backend DP do canal Fatos Mecanicos (mesmo dp_token_file, mesmas contas). veo_3_1_lite_relaxed = fila gratis.",
+    "video_account_id": "thigasconta01@gmail.com"
+  },
+  "category": "historia"
+}
